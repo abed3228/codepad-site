@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CodePad IDE — Privacy Policy</title>
+<style>:root{color-scheme:light dark;--fg:#1c1c1e;--bg:#fff;--line:#d1d1d6;--link:#0060c0}
+@media(prefers-color-scheme:dark){:root{--fg:#f2f2f7;--bg:#0f1115;--line:#3a3a3c;--link:#6cb4ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,system-ui,sans-serif}
+main{max-width:42rem;margin:auto;padding:2rem 1rem 4rem}h1{line-height:1.2}h2{margin-top:2rem}a{color:var(--link)}
+li{margin:.6rem 0}section+section{border-top:1px solid var(--line);margin-top:3rem;padding-top:1rem}</style>
+</head>
+<body>
+<main>
+<p><a href="index.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="#he" lang="he">עברית</a></p>
+<section>
+<h1>CodePad IDE — Privacy Policy</h1>
+<p><em>Last updated: December 26, 2026</em></p>
+<p>CodePad IDE is a development environment that runs on your device. Its privacy model is simple: <strong>your code and credentials stay with you.</strong></p>
+<h2>What we collect</h2>
+<p><strong>Nothing.</strong> CodePad has no analytics, no telemetry, no advertising, no user accounts, and no server operated by us. We never see your code, your credentials, your prompts, or anything about how you use the app.</p>
+<h2>Where your data lives</h2>
+<ul><li><strong>Projects and files</strong> are stored on your device (and in your iCloud Drive if you place them there). Publishing a project to the Files app moves it to a container on your device that other apps you authorize can access.</li><li><strong>Passwords, SSH keys, and tokens</strong> are stored in the Apple Keychain and, optionally, in an encrypted vault protected by Face ID / passcode. They are used only to connect to services you configure.</li><li><strong>Editor state, snippets, themes, and plugins</strong> are stored locally on your device. If you enable <strong>iCloud Sync</strong> in Settings, snippets, imported themes and — only if you opt in — SSH host <em>names and addresses</em> sync between your own devices through your personal iCloud account. Passwords and private keys are never included.</li><li><strong>Diagnostics.</strong> iOS gives CodePad reports about crashes, hangs and heavy resource use. They are kept only on your device, in Settings → Privacy → Diagnostics, where you can read and delete them. They are sent to no one unless you share one yourself. Separately, if you chose in iOS Settings to share analytics with app developers, Apple may give us its own crash statistics, which do not identify you.</li></ul>
+<h2>Code that runs on your device</h2>
+<p>Python, JavaScript, C, C++ and Lua programs run on your device. A program you run can use the network if its code does so. Plugins run in an isolated process. A plugin can contact only the sites it lists and you approve; if it can also read your code, it could send that code to those sites. You can turn this off for each plugin and see its recent connections, which are kept only on your device.</p>
+<h2>Connections the app makes — only at your direction</h2>
+<p>CodePad connects to third parties only when you configure or start it. Each of them can see your IP address, and its own privacy policy applies.</p>
+<ul><li><strong>Git hosting</strong> (GitHub, GitLab, Bitbucket, or your own server) when you clone, pull, push, sign in, or read, review and merge pull requests. Your credentials go directly to the provider you chose. GitHub Codespaces is contacted when you use it.</li><li><strong>Your SSH / development servers</strong> when you open a connection you set up. Your project is copied there when you build, run, test or debug on that computer, or start a coding agent. Claude Code and Codex run there under your own accounts with them, and send your instructions and the project content they need to Anthropic or OpenAI.</li><li><strong>AI providers.</strong> On-device AI (MLX) processes everything locally. If you configure an external provider (for example OpenAI, Anthropic, or a self-hosted server), the text needed for your request is sent to it after detected secrets are redacted; automatic detection can miss a secret. Sending the open file automatically and inline suggestions from an external provider are off until you turn them on.</li><li><strong>Plugins you allow to use the network</strong> contact the sites shown when you approved them. The included npm Version Check sends the package names in the open package.json to registry.npmjs.org.</li><li><strong>Live Share, nearby.</strong> When you start or join a session, your device name is visible to nearby devices and to the participants, together with the shared files and your cursor. The connection is encrypted and stays on your local network.</li><li><strong>Live Share, with a link.</strong> The session passes through a relay on a computer or server that you or the person who invited you chose, and, when you share through your computer, through Cloudflare or Tailscale; we do not operate a relay. File contents, names and cursors are encrypted end to end with a key contained only in the invite link. The relay can see the participants&#x27; IP addresses, the time and the size of the traffic. Anyone who has the link can join and edit until you stop sharing.</li><li><strong>Downloads you request.</strong> AI models come from Hugging Face, the C/C++ compiler from the npm registry, its optional exceptions and threads libraries from GitHub, and Python packages from PyPI (pypi.org and files.pythonhosted.org), which receive the names of the packages you install. Installing JavaScript packages does the same with the npm registry (registry.npmjs.org). Programs you write and run can use the network themselves.</li></ul>
+<h2>Your rights</h2>
+<p>Because we hold no data about you, there is nothing for us to disclose, sell, or delete. Removing the app (and your iCloud data, if any) removes everything on your device. Files you shared in a Live Share session or copied to a server remain with the people and servers that received them.</p>
+<h2>Children</h2>
+<p>CodePad is a professional developer tool; it collects no data from anyone, including children.</p>
+<h2>Contact</h2>
+<p><a href="mailto:info@skymirage.com">info@skymirage.com</a></p>
+</section>
+<section id="he" lang="he" dir="rtl">
+<h1>מדיניות פרטיות — CodePad IDE</h1>
+<p><em>עודכן: 26 בדצמבר 2026</em></p>
+<p>‏CodePad IDE היא סביבת פיתוח שרצה על המכשיר שלך. מודל הפרטיות פשוט: <strong>הקוד והאישורים שלך נשארים אצלך.</strong></p>
+<h2>מה אנחנו אוספים</h2>
+<p><strong>כלום.</strong> אין אנליטיקס, אין טלמטריה, אין פרסומות, אין חשבונות משתמש, ואין שרת שמופעל על ידינו. אנחנו לעולם לא רואים את הקוד, האישורים, הבקשות ל-AI או השימוש שלך.</p>
+<h2>איפה הנתונים שלך</h2>
+<ul><li><strong>פרויקטים וקבצים</strong> — על המכשיר שלך (וב-iCloud Drive אם בחרת לשים אותם שם). פרסום פרויקט לאפליקציית הקבצים מעביר אותו למכל על המכשיר שאפליקציות שאישרת יכולות לגשת אליו.</li><li><strong>סיסמאות, מפתחות SSH וטוקנים</strong> — ב-Keychain של Apple, ואם תבחר גם בכספת מוצפנת מוגנת Face ID / קוד. משמשים רק לחיבור לשירותים שהגדרת.</li><li><strong>מצב העורך, snippets, ערכות נושא ותוספים</strong> — מקומית על המכשיר. אם תפעיל <strong>סנכרון iCloud</strong> בהגדרות, snippets, ערכות מיובאות — ורק אם תבחר בכך, <em>שמות וכתובות</em> של מארחי SSH — יסונכרנו בין המכשירים שלך דרך חשבון ה-iCloud האישי שלך. סיסמאות ומפתחות פרטיים לעולם לא נכללים.</li><li><strong>אבחון.</strong> ‏iOS מוסר ל-CodePad דוחות על קריסות, תקיעות ושימוש כבד במשאבים. הם נשמרים רק במכשיר שלך, ב-הגדרות ← פרטיות ← אבחון, ושם אפשר לקרוא ולמחוק אותם. הם לא נשלחים לאיש אלא אם תשתף דוח בעצמך. בנפרד, אם בחרת בהגדרות iOS לשתף ניתוח נתונים עם מפתחי אפליקציות, Apple עשויה למסור לנו סטטיסטיקת קריסות משלה, שאינה מזהה אותך.</li></ul>
+<h2>קוד שרץ על המכשיר שלך</h2>
+<p>תוכניות Python, ‏JavaScript, ‏C, ‏C++ ו-Lua רצות על המכשיר שלך. תוכנית שאתה מריץ יכולה להשתמש ברשת אם הקוד שלה עושה זאת. תוספים רצים בתהליך מבודד. תוסף יכול לפנות רק לאתרים שהוא מפרט ושאישרת; אם הוא יכול גם לקרוא את הקוד שלך, הוא עלול לשלוח אותו לאתרים האלה. אפשר לכבות זאת לכל תוסף ולראות את החיבורים האחרונים שלו, שנשמרים רק במכשיר שלך.</p>
+<h2>חיבורים — רק ביוזמתך</h2>
+<p>‏CodePad מתחברת לצד שלישי רק כשאתה מגדיר או מפעיל זאת. כל אחד מהם יכול לראות את כתובת ה-IP שלך, ומדיניות הפרטיות שלו חלה.</p>
+<ul><li><strong>אחסון Git</strong> ‏(GitHub, ‏GitLab, ‏Bitbucket או שרת משלך) בעת clone, ‏pull, ‏push, התחברות, או קריאה, סקירה ומיזוג של Pull Requests. האישורים עוברים ישירות לספק שבחרת. ‏GitHub Codespaces — כשאתה משתמש בו.</li><li><strong>שרתי ה-SSH / הפיתוח שלך</strong> כשאתה פותח חיבור שהגדרת. הפרויקט מועתק לשם כשאתה בונה, מריץ, בודק או מדבג על אותו מחשב, או מפעיל סוכן קוד. ‏Claude Code ו-Codex רצים שם תחת החשבונות שלך אצלם, ושולחים ל-Anthropic או ל-OpenAI את ההנחיות שלך ואת תוכן הפרויקט שהם צריכים.</li><li><strong>ספקי AI.</strong> ‏AI על המכשיר (MLX) מעבד הכול מקומית. אם הגדרת ספק חיצוני (למשל OpenAI, ‏Anthropic או שרת משלך), הטקסט הדרוש לבקשה נשלח אליו אחרי הסתרת סודות שזוהו; הזיהוי האוטומטי עלול להחמיץ סוד. שליחה אוטומטית של הקובץ הפתוח והשלמות בזמן הקלדה מספק חיצוני כבויות עד שתפעיל אותן.</li><li><strong>תוספים שאישרת להם להשתמש ברשת</strong> פונים לאתרים שהוצגו כשאישרת אותם. התוסף הכלול npm Version Check שולח ל-registry.npmjs.org את שמות החבילות שב-package.json הפתוח.</li><li><strong>Live Share בקרבת מקום.</strong> כשאתה פותח הפעלה או מצטרף אליה, שם המכשיר שלך גלוי למכשירים קרובים ולמשתתפים, יחד עם הקבצים המשותפים ומיקום הסמן. החיבור מוצפן ונשאר ברשת המקומית.</li><li><strong>Live Share עם קישור.</strong> ההפעלה עוברת דרך ממסר במחשב או בשרת שאתה או מי שהזמין אותך בחרתם, וכשמשתפים דרך המחשב גם דרך Cloudflare או Tailscale; אנחנו לא מפעילים ממסר. תוכן הקבצים, השמות והסמנים מוצפנים מקצה לקצה במפתח שנמצא רק בקישור ההזמנה. הממסר יכול לראות את כתובות ה-IP של המשתתפים, את הזמן ואת נפח התעבורה. כל מי שיש לו את הקישור יכול להצטרף ולערוך עד שתפסיק לשתף.</li><li><strong>הורדות שביקשת.</strong> מודלי AI מורדים מ-Hugging Face, קומפיילר ה-C/C++ ממאגר npm, הספריות הנוספות שלו (exceptions ו-threads) מ-GitHub, וחבילות Python מ-PyPI ‏(pypi.org ו-files.pythonhosted.org), שמקבל את שמות החבילות שאתה מתקין. התקנת חבילות JavaScript פונה באותו אופן למאגר npm ‏(registry.npmjs.org). תוכניות שאתה כותב ומריץ יכולות להשתמש ברשת בעצמן.</li></ul>
+<h2>הזכויות שלך</h2>
+<p>מכיוון שאיננו מחזיקים נתונים עליך — אין לנו מה לחשוף, למכור או למחוק. הסרת האפליקציה (ונתוני ה-iCloud שלך, אם יש) מסירה את כל מה שבמכשיר. קבצים ששיתפת ב-Live Share או העתקת לשרת נשארים אצל מי שקיבל אותם.</p>
+<h2>ילדים</h2>
+<p>‏CodePad היא כלי פיתוח מקצועי; היא לא אוספת נתונים מאף אחד, כולל ילדים.</p>
+<h2>יצירת קשר</h2>
+<p><a href="mailto:info@skymirage.com">info@skymirage.com</a></p>
+</section>
+</main>
+</body>
+</html>
